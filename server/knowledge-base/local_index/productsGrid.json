@@ -1,0 +1,11 @@
+{
+  "url": "file:///Users/devashish/Desktop/AI%20prod%20demo%20ext/test-website/index.html",
+  "timestamp": "2025-10-03T16:11:41.809Z",
+  "elementId": "productsGrid",
+  "transcription": "Here, you can see the feature product.",
+  "htmlInline": "<div class=\"products-grid\" id=\"productsGrid\">\n                <div class=\"product-card\" data-category=\"electronics\">\n                    <div class=\"product-image\">📱</div>\n                    <div cl",
+  "training": {
+    "description": "Here, you can see the feature product.",
+    "trained_at": "2025-10-03T16:11:41.809Z"
+  }
+}

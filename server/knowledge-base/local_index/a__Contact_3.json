@@ -1,0 +1,11 @@
+{
+  "url": "file:///Users/devashish/Desktop/AI%20prod%20demo%20ext/test-website/index.html",
+  "timestamp": "2025-10-03T17:26:09.808Z",
+  "elementId": "a__Contact_3",
+  "transcription": "in here.",
+  "htmlInline": "<a href=\"#contact\">Contact</a>",
+  "training": {
+    "description": "in here.",
+    "trained_at": "2025-10-03T17:26:09.808Z"
+  }
+}

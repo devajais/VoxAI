@@ -1,0 +1,11 @@
+{
+  "url": "https://www.amazon.in/",
+  "timestamp": "2025-10-03T17:29:32.866Z",
+  "elementId": "nav-global-location-popover-link",
+  "transcription": "This is to update location.",
+  "htmlInline": "<a id=\"nav-global-location-popover-link\" role=\"button\" tabindex=\"0\" class=\"nav-a nav-a-2 a-popover-trigger a-declarative nav-progressive-attribute\" href=\"\">\n            <div class=\"nav-sprite nav-prog",
+  "training": {
+    "description": "This is to update location.",
+    "trained_at": "2025-10-03T17:29:32.866Z"
+  }
+}

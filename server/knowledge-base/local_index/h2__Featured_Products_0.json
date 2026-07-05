@@ -1,0 +1,11 @@
+{
+  "url": "file:///Users/devashish/Desktop/AI%20prod%20demo%20ext/test-website/index.html",
+  "timestamp": "2025-10-03T15:58:05.636Z",
+  "elementId": "h2__Featured_Products_0",
+  "transcription": "Test transcription - this should appear in the UI",
+  "htmlInline": "<h2>Featured Products</h2>",
+  "training": {
+    "description": "Test transcription - this should appear in the UI",
+    "trained_at": "2025-10-03T15:58:05.636Z"
+  }
+}

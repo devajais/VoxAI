@@ -1,0 +1,11 @@
+{
+  "url": "https://www.amazon.in/",
+  "timestamp": "2025-10-03T17:29:32.865Z",
+  "elementId": "icp-touch-link-language",
+  "transcription": "Where I can change language.",
+  "htmlInline": "<div class=\"icp-button nav-active\" id=\"icp-touch-link-language\">\n<a href=\"/customer-preferences/edit?ie=UTF8&amp;preferencesReturnUrl=%2F&amp;ref_=footer_lang\" class=\"icp-language-link\" aria-label=\"Ch",
+  "training": {
+    "description": "Where I can change language.",
+    "trained_at": "2025-10-03T17:29:32.865Z"
+  }
+}

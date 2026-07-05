@@ -1,0 +1,11 @@
+{
+  "url": "file:///Users/devashish/Desktop/AI%20prod%20demo%20ext/test-website/index.html",
+  "timestamp": "2025-10-03T16:11:41.803Z",
+  "elementId": "div_logo__DemoShop_1",
+  "transcription": "Here, it is the logo.",
+  "htmlInline": "<div class=\"logo\">🛍️ DemoShop</div>",
+  "training": {
+    "description": "Here, it is the logo.",
+    "trained_at": "2025-10-03T16:11:41.803Z"
+  }
+}

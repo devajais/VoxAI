@@ -1,0 +1,11 @@
+{
+  "url": "file:///Users/devashish/Desktop/AI%20prod%20demo%20ext/test-website/index.html",
+  "timestamp": "2025-10-03T16:11:41.810Z",
+  "elementId": "div_loginform_Login_to_Your_Accoun_33",
+  "transcription": "login by clicking the email and password.",
+  "htmlInline": "<div class=\"login-form\">\n                <h2>Login to Your Account</h2>\n                <form id=\"loginForm\">\n                    <div class=\"form-group\">\n                        <label for=\"email\">Em",
+  "training": {
+    "description": "login by clicking the email and password.",
+    "trained_at": "2025-10-03T16:11:41.810Z"
+  }
+}

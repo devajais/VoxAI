@@ -1,0 +1,29 @@
+{
+  "name": "ai-product-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered Chrome extension for website training and user assistance",
+  "main": "server/websocket-server.js",
+  "scripts": {
+    "start": "node server/websocket-server.js",
+    "dev": "nodemon server/websocket-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "chrome-extension",
+    "voice-assistant",
+    "website-training"
+  ],
+  "author": "AI Product Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "@deepgram/sdk": "^3.2.0",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

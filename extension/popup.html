@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Product Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="icon">🤖</span>
+        <h1>AI Product Assistant</h1>
+      </div>
+      <div class="status-indicator" id="connectionStatus">
+        <span class="dot offline"></span>
+        <span class="text">Connecting...</span>
+      </div>
+    </header>
+
+    <div class="mode-selector">
+      <button class="mode-btn" id="trainingModeBtn" data-mode="training">
+        <span class="mode-icon">🎓</span>
+        <span class="mode-title">Training Mode</span>
+        <span class="mode-desc">Teach the AI about this website</span>
+      </button>
+      
+      <button class="mode-btn" id="productionModeBtn" data-mode="production">
+        <span class="mode-icon">🚀</span>
+        <span class="mode-title">Production Mode</span>
+        <span class="mode-desc">Get help navigating this website</span>
+      </button>
+    </div>
+
+    <div class="panel" id="trainingPanel" style="display: none;">
+      <div class="panel-header">
+        <h3>🎓 Training Mode</h3>
+        <p>Teach the AI about elements on this page</p>
+      </div>
+      
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-label">Components Found:</span>
+          <span class="stat-value" id="componentsCount">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Trained Items:</span>
+          <span class="stat-value" id="trainedCount">0</span>
+        </div>
+      </div>
+      
+      <div class="button-group">
+        <button id="crawlBtn" class="btn btn-primary">
+          <span class="btn-icon">🔍</span>
+          1. Crawl Page
+        </button>
+        
+        <button id="startTrainingBtn" class="btn btn-success" disabled>
+          <span class="btn-icon">🎤</span>
+          2. Start Voice Training
+        </button>
+        
+        <button id="stopTrainingBtn" class="btn btn-danger" style="display: none;">
+          <span class="btn-icon">⏹️</span>
+          Stop Training
+        </button>
+        
+        <button id="viewKnowledgeBtn" class="btn btn-info" style="margin-top: 10px;">
+          <span class="btn-icon">📚</span>
+          View Knowledge Base
+        </button>
+      </div>
+      
+      <!-- Voice Transcription Display -->
+      <div id="transcriptionDisplay" class="transcription-box" style="display: none;">
+        <div class="transcription-header">
+          <span class="transcription-title">🎤 Voice Transcription</span>
+          <button id="clearTranscription" class="btn-small">Clear</button>
+        </div>
+        <div id="transcriptionText" class="transcription-content">
+          Listening...
+        </div>
+      </div>
+
+      <div class="instructions">
+        <h4>How to train:</h4>
+        <ol>
+          <li>Click "Crawl Page" to find elements</li>
+          <li>Click "Start Voice Training"</li>
+          <li>Hover over elements and describe them</li>
+          <li>Click elements to record descriptions</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="panel" id="productionPanel" style="display: none;">
+      <div class="panel-header">
+        <h3>🚀 Production Mode</h3>
+        <p>Ask the AI to help you navigate</p>
+      </div>
+
+      <div class="voice-controls">
+        <button class="btn btn-large btn-primary" id="voiceQueryBtn">
+          <span class="btn-icon">🎤</span>
+          Ask Question (Alt+A)
+        </button>
+        
+        <button class="btn btn-large btn-danger" id="stopVoiceBtn" style="display: none;">
+          <span class="btn-icon">⏹️</span>
+          Stop Listening
+        </button>
+      </div>
+
+      <div class="query-examples">
+        <h4>Try asking:</h4>
+        <div class="example-queries">
+          <span class="query-tag">"Show me the search button"</span>
+          <span class="query-tag">"Where do I login?"</span>
+          <span class="query-tag">"Find the submit button"</span>
+          <span class="query-tag">"How do I add to cart?"</span>
+        </div>
+      </div>
+
+      <div class="keyboard-shortcut">
+        <span class="shortcut-key">Alt + A</span>
+        <span class="shortcut-desc">Quick voice activation</span>
+      </div>
+    </div>
+
+    <div class="panel" id="welcomePanel">
+      <div class="welcome-content">
+        <div class="welcome-icon">🎯</div>
+        <h3>Welcome to AI Product Assistant</h3>
+        <p>Choose a mode to get started:</p>
+        
+        <div class="feature-list">
+          <div class="feature">
+            <span class="feature-icon">🎓</span>
+            <div class="feature-text">
+              <strong>Training Mode:</strong> Teach the AI about website elements
+            </div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">🚀</span>
+            <div class="feature-text">
+              <strong>Production Mode:</strong> Get AI assistance navigating websites
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="server-status">
+        <span class="status-text" id="serverStatus">Server: Disconnected</span>
+      </div>
+      <div class="version">v1.0.0</div>
+    </footer>
+  </div>
+
+  <!-- Knowledge Base Modal -->
+  <div id="knowledgeModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>📚 Knowledge Base</h3>
+        <button id="closeModal" class="btn-close">×</button>
+      </div>
+      <div class="modal-body">
+        <div id="knowledgeList" class="knowledge-list">
+          <!-- Training items will be populated here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
